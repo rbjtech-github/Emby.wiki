@@ -4,7 +4,7 @@
 
 There are a number of possible answers – lets explore them one at a time.
 
-## Your TV does not have the necessary hardware to natively play the UHD Remux.
+## Your TV may not have the necessary hardware to natively play the UHD Remux.
 
 Media files (MKV/MP4) created from UHD Bluray disks are designed to work with Hardware based UHD Bluray players – thus they maximise the UHD Bluray disk specification in terms of –
 
