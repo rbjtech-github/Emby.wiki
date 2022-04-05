@@ -1,4 +1,4 @@
-**All trademarks acknowledged.**
+**_All trademarks acknowledged._**
 
 # Why does the Emby TV App transcode when trying to play a 4K UHD Remux on my 4K TV ? 
 
