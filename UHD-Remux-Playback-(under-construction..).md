@@ -21,12 +21,18 @@ Media files (MKV/MP4) created from UHD Bluray disks are designed to work with Ha
 
 This can be any combination of the following –
 
-•	Dolby TrueHD 7.1 (with or without Atmos)
-•	DTS-HD 7.1 (with or without DTS:X)
+* Dolby TrueHD 7.1 (with or without Atmos)
 
-Unless modified, one of these will be the Default Audio track on the UHD Disk, thus it will normally also be the Default Audio track on the Media file (MKV/MP4).
-DTS-HD has an Uncompressed ‘Core’ which it should default to in the event a DTS-HD decoder is not available – but only if your TV supports DTS.  
 Dolby TrueHD may also have an AC3 ‘Core’ – it depends on how the UHD disk was extracted.  It is usually extracted as a separate AC3 track. 
+
+* DTS-HD 7.1 (with or without DTS:X)
+
+DTS-HD has an Uncompressed ‘Core’ which it should default to in the event a DTS-HD decoder not being available – but only if your TV supports DTS.  
+
+Unless modified, one of these will be the **Default** Audio track on the UHD Disk, thus it will normally also be the Default Audio track on the Media file (MKV/MP4).
+
+
+
 
 
 Other Audio : It is optional for the UHD disk to contain compressed audio tracks such as  
