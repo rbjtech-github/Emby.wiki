@@ -1,5 +1,5 @@
 
-# Question : Why does the Emby TV App transcode when trying to play a 4K UHD Remux on my 4K TV ? 
+# Why does the Emby TV App transcode when trying to play a 4K UHD Remux on my 4K TV ? 
 
 There are a number of possible answers – lets explore them one at a time.
 
@@ -15,14 +15,20 @@ Media files (MKV/MP4) created from UHD Bluray disks are designed to work with Ha
 
 > **HDR Profile :** The UHD Specification Profile for Dolby Vision is different  vs the ‘streaming’ version, thus many TV players simply do not work with these UHD based DV profiles. 
    
-Audio
-HD Audio : The UHD Specification allows the disk to use HD Audio – This is uncompressed High Definition Audio and uses a much larger bitrate vs uncompressed audio such as Dolby Digital (DD/AC3), DTS or AAC/MP3.
+### Audio
+
+> **HD Audio :** The UHD Specification specifies the disk must use HD Audio – This is uncompressed High Definition Audio and uses a much larger bitrate vs uncompressed audio.
+
 This can be any combination of the following –
+
 •	Dolby TrueHD 7.1 (with or without Atmos)
 •	DTS-HD 7.1 (with or without DTS:X)
+
 Unless modified, one of these will be the Default Audio track on the UHD Disk, thus it will normally also be the Default Audio track on the Media file (MKV/MP4).
 DTS-HD has an Uncompressed ‘Core’ which it should default to in the event a DTS-HD decoder is not available – but only if your TV supports DTS.  
 Dolby TrueHD may also have an AC3 ‘Core’ – it depends on how the UHD disk was extracted.  It is usually extracted as a separate AC3 track. 
+
+
 Other Audio : It is optional for the UHD disk to contain compressed audio tracks such as  
 •	Dolby Digital 5.1 aka AC3 – A DVD & Blu-Ray Standard
 •	DTS 5.1 - A DVD & Blu-Ray Standard
