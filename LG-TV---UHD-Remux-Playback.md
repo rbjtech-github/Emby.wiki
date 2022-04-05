@@ -1,6 +1,6 @@
 
 
-## Background
+# Background
 
 There are two primary types of Audio that can be played with Media files – 
 
@@ -8,12 +8,12 @@ There are two primary types of Audio that can be played with Media files –
 
 _Compressed Audio_ uses a lot less data (bitrate) and thus is used for streaming services such as Netflix while _HD Uncompressed Audio_ is the primary audio on ‘physical’ media such as Blu-Ray or Ultra HD Blu-Ray disks because they have much more capacity to store the data.   ‘Rips’ of this UHD physical media may contain the HD Audio streams, the result is a technical scenario that was outside the scope of the original TV architecture design.
 
-### _Where does Atmos or DTS:X come in ?_
+## _Where does Atmos or DTS:X come in ?_
 
 Dolby Atmos/DTS:X is a technology where the sound is given additional data to allow it to use extra positional speakers that you may have as part of your AV Sound setup.    Generally, these are ‘height’ speakers that give you the full 360 degrees experience.  
 Atmos data can be applied to both Compressed Audio (in the form of Dolby Digital PLUS – EAC3) and HD Audio in the form of True-HD (THD).  DTS:X data can only be applied to DTS-HD uncompressed Audio.
 
-### _How can I get Emby to play Atmos using my Sound Bar or AV Receiver ?_
+## _How can I get Emby to play Atmos using my Sound Bar or AV Receiver ?_
 
 As most people connected their DVD/Blu-Ray Player directly to the TV itself, a standard called ARC (Audio Return Channel) was introduced to pass the Audio back FROM the TV to the external amplifier.  This was originally via Optical or Co-Ax cable but these days it’s via HDMI.  This was great for DD/DD+/DTS compressed sound, but it was never designed for uncompressed sound as the hardware was not available.
    
