@@ -21,26 +21,21 @@ Media files (MKV/MP4) created from UHD Bluray disks are designed to work with Ha
 
 This can be any combination of the following –
 
-* Dolby TrueHD 7.1 (with or without Atmos)
+* _Dolby TrueHD 7.1 (with or without Atmos)_ - Dolby TrueHD may also have an AC3 ‘Core’ – it depends on how the UHD disk was extracted.  It is usually extracted as a separate AC3 track. 
 
-Dolby TrueHD may also have an AC3 ‘Core’ – it depends on how the UHD disk was extracted.  It is usually extracted as a separate AC3 track. 
-
-* DTS-HD 7.1 (with or without DTS:X)
-
-DTS-HD has an Uncompressed ‘Core’ which it should default to in the event a DTS-HD decoder not being available – but only if your TV supports DTS.  
+* _DTS-HD 7.1 (with or without DTS:X)_ - DTS-HD has an Uncompressed ‘Core’ which it should default to in the event a DTS-HD decoder not being available – but only if your TV supports DTS.  
 
 Unless modified, one of these will be the **Default** Audio track on the UHD Disk, thus it will normally also be the Default Audio track on the Media file (MKV/MP4).
 
+> **Other Audio :** It is _optional_ for the UHD disk to contain compressed audio tracks for backwards compatibility such as -
+  
+* _Dolby Digital 5.1_ aka AC3 – A DVD & Blu-Ray Standard
+* _DTS 5.1_ - A DVD & Blu-Ray Standard
 
+Unless they have been externally added to the MKV – it is unusual to find the following tracks on a UHD disk –
 
-
-
-Other Audio : It is optional for the UHD disk to contain compressed audio tracks such as  
-•	Dolby Digital 5.1 aka AC3 – A DVD & Blu-Ray Standard
-•	DTS 5.1 - A DVD & Blu-Ray Standard
-Unless they have been externally added to the MKV – it is not normal to find the following tracks on the UHD disk –
-•	Dolby Digital Plus aka EAC3 (with or without Atmos).   This is the primary ‘streaming’ audio standard as it can also contain Dolby Atmos data and is of higher quality than AC3 at the same bitrate.
-•	Advanced Audio Codec or AAC.  This is generally added for full compatibility with hardware but some devices only support Stereo (2.0) and not 5.1 channels.
+* _Dolby Digital Plus_ aka EAC3 (with or without Atmos).   This is the primary ‘streaming’ audio standard as it can also contain Dolby Atmos data and is of higher quality than AC3 at the same bitrate.
+* _Advanced Audio Codec_ or AAC.  This is generally added for full compatibility with hardware but some devices only support Stereo (2.0) and not 5.1 channels.
 
 Default Track : The majority of TV Hardware based sound systems/speakers do not work with HD Audio when generated from the TV itself (ie an App).   Thus, when Emby scans the hardware to see if it can play the default HD Audio track, it reports back that it is unsupported, and will attempt to transcode that HD Audio track to a compatible format.  It will do this even if an alternative uncompressed/compatible track is available within the MKV/MP4 because emby has no way to know if this is valid for use.  It may be a commentary track as an example.  This audio transcoding may have repercussions which are detailed later.
 
