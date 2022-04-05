@@ -1,17 +1,18 @@
 
-Question : Why does the Emby TV App transcode when trying to play a 4K UHD Remux on my 4K TV ? 
+# Question : Why does the Emby TV App transcode when trying to play a 4K UHD Remux on my 4K TV ? 
 
 There are a number of possible answers – lets explore them one at a time.
 
-# **Your TV does not have the necessary hardware to natively play the UHD Remux.**
+## Your TV does not have the necessary hardware to natively play the UHD Remux.
 
 Media files (MKV/MP4) created from UHD Bluray disks are designed to work with Hardware based UHD Bluray players – thus they maximise the UHD Bluray disk specification in terms of –
 
-# Video
+### Video
 
-Bitrate : The bitrate of a UHD Remux will be anything from 50Mbit/sec to 100Mbit/sec – this is  approx. 5x the bitrate that is used for 4K Netflix.  As a consequence, many TV’s do not have the hardware processing power to work with this bitrate.
+> Bitrate : The bitrate of a UHD Remux will be anything from 50Mbit/sec to 100Mbit/sec – this is  approx. 5x the bitrate that is used for 4K Netflix.  As a consequence, many TV’s do not have the hardware processing power to work with this bitrate.
 HDR Type : The UHD Specification allows for all types of HDR – HDR10, HDR10+, Dolby Vision.    The good news however is unlike the streaming services, if your device does not support DV, then it will fallback to HDR as they are both included. However ..
-HDR Profile : The UHD Specification Profile for Dolby Vision is different  vs the ‘streaming’ version, thus many TV players simply do not work with these UHD based DV profiles.    
+> HDR Profile : The UHD Specification Profile for Dolby Vision is different  vs the ‘streaming’ version, thus many TV players simply do not work with these UHD based DV profiles. 
+   
 Audio
 HD Audio : The UHD Specification allows the disk to use HD Audio – This is uncompressed High Definition Audio and uses a much larger bitrate vs uncompressed audio such as Dolby Digital (DD/AC3), DTS or AAC/MP3.
 This can be any combination of the following –
