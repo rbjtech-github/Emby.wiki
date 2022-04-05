@@ -24,7 +24,7 @@ This can be any combination of the following –
 
 * _Dolby TrueHD 7.1 (with or without Atmos)_ - Dolby TrueHD may also have an AC3 ‘Core’ – it depends on how the UHD disk was extracted.  It is usually extracted as a separate AC3 track. 
 
-* _DTS-HD 7.1 (with or without DTS:X)_ - DTS-HD has an Uncompressed ‘Core’ which it should default to in the event a DTS-HD decoder not being available – but only if your TV supports DTS.  
+* _DTS-HD Master Audio 7.1 (with or without DTS:X)_ - DTS-HD has an Uncompressed ‘Core’ which it should default to in the event a DTS-HD decoder not being available – but only if your TV supports DTS.  
 
 Unless modified, one of these will be the **Default** Audio track on the UHD Disk, thus it will normally also be the Default Audio track on the Media file (MKV/MP4).
 
