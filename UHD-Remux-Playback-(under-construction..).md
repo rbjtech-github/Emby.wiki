@@ -17,7 +17,7 @@ Media files (MKV/MP4) created from UHD Bluray disks are designed to work with Ha
    
 ### Audio
 
-> **HD Audio :** The UHD Specification specifies the disk must use HD Audio – This is uncompressed High Definition Audio and uses a much larger bitrate vs uncompressed audio.
+> **Uncompressed HD Audio :** The UHD Specification specifies the disk must use HD Audio – This is uncompressed High Definition Audio and uses a much larger bitrate vs uncompressed audio.
 
 This can be any combination of the following –
 
@@ -27,7 +27,7 @@ This can be any combination of the following –
 
 Unless modified, one of these will be the **Default** Audio track on the UHD Disk, thus it will normally also be the Default Audio track on the Media file (MKV/MP4).
 
-> **Other Audio :** It is _optional_ for the UHD disk to contain compressed audio tracks for backwards compatibility such as -
+> **Compressed Audio :** It is _optional_ for the UHD disk to contain compressed audio tracks for backwards compatibility such as -
   
 * _Dolby Digital 5.1_ aka AC3 – A DVD & Blu-Ray Standard
 * _DTS 5.1_ - A DVD & Blu-Ray Standard
@@ -37,18 +37,11 @@ Unless they have been externally added to the MKV – it is unusual to find the 
 * _Dolby Digital Plus_ aka EAC3 (with or without Atmos).   This is the primary ‘streaming’ audio standard as it can also contain Dolby Atmos data and is of higher quality than AC3 at the same bitrate.
 * _Advanced Audio Codec_ or AAC.  This is generally added for full compatibility with hardware but some devices only support Stereo (2.0) and not 5.1 channels.
 
-Default Track : The majority of TV Hardware based sound systems/speakers do not work with HD Audio when generated from the TV itself (ie an App).   Thus, when Emby scans the hardware to see if it can play the default HD Audio track, it reports back that it is unsupported, and will attempt to transcode that HD Audio track to a compatible format.  It will do this even if an alternative uncompressed/compatible track is available within the MKV/MP4 because emby has no way to know if this is valid for use.  It may be a commentary track as an example.  This audio transcoding may have repercussions which are detailed later.
-
- 
+> **Default Track :** The majority of TV Hardware based sound systems/speakers do not work with HD Audio when **generated from the TV itself** (ie an App).   Thus, when Emby scans the hardware to see if it can play the default HD Audio track, it reports back that it is unsupported, and will attempt to transcode that HD Audio track to a compatible format.  It will do this even if an alternative uncompressed/compatible track is available within the MKV/MP4 because emby has no way to know if this is valid for use - It may be a commentary track as an example.  This audio transcoding may have repercussions which are detailed later.
 
 
-both 4K Video AND HD Audio 
+***
 
-
-If you wish to Direct Play – maintaining the HDR (incl Dolby Vision) then you need to either :-
-a)	Select a compatible Audio Track BEFORE playing – ie AC3
-b)	Add a compatible Audio Track (ie AC3) as the Default Track
-In the last couple of years, DTS 
 
 
 Background
