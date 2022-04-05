@@ -64,11 +64,17 @@ On 2019 Models and later, the TV Hardware supports eARC but only from External S
 
 So in summary, you have two options to play HD Audio Dolby Atmos –
 Option 1
- 
+
+![https://github.com/rbjtech-github/Emby/blob/main/emby_uhd_shield1.png](https://github.com/rbjtech-github/Emby/blob/main/emby_uhd_shield1.png)
+
 If your LG TV is year 2019+ and has eARC, then you can pass the HD Audio to your Receiver or Soundbar by means of an External Player via the TV eARC HDMI Interface.  
 Option 2
-  
+
+![https://github.com/rbjtech-github/Emby/blob/main/emby_uhd_shield2.png](https://github.com/rbjtech-github/Emby/blob/main/emby_uhd_shield2.png)
+
 If your LG TV does not have eARC, then you can pass the HD Audio to your Receiver or Soundbar(*) directly by means of an External Player. Video only is then passed to the LG TV. No ARC or eARC is required.  (*) Note the soundbar/receiver must have an HDMI passthough interface.
+
+![https://github.com/rbjtech-github/Emby/blob/main/emby_uhd_shield3.png](https://github.com/rbjtech-github/Emby/blob/main/emby_uhd_shield3.png)
  
 Connecting the LG TV directly to the ARC or eARC enabled Receiver/Soundbar will only work for compressed Audio (DD,DD+), it will not work for HD Audio without Emby transcoding the streams.
 
